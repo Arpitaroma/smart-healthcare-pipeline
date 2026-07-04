@@ -1,0 +1,31 @@
+2026-07-03 12:21:55,930 - INFO - --- Extract Phase Initiated ---
+2026-07-03 12:21:55,950 - INFO - Extraction Successful. Retrieved 8 patient rows.
+2026-07-03 12:21:55,950 - INFO - --- Transform Phase & Quality Gate Initiated ---
+2026-07-03 12:21:55,960 - CRITICAL - Pipeline crashed during execution block: "['Patient_ID'] not in index"
+
+2026-07-03 12:23:29,522 - INFO - --- Extract Phase Initiated ---
+2026-07-03 12:23:29,527 - INFO - Extraction Successful. Retrieved 8 patient rows.
+2026-07-03 12:23:29,527 - INFO - --- Transform Phase & Quality Gate Initiated ---
+2026-07-03 12:23:29,534 - INFO - Parsing Blood_Pressure into discrete numerical metrics...
+2026-07-03 12:23:29,544 - INFO - Transformation Complete. Cleaned records remaining: 8 (Dropped: 0)
+2026-07-03 12:23:29,544 - INFO - --- Load Phase Initiated ---
+2026-07-03 12:23:29,607 - INFO - Opening database pipeline stream to Docker...
+2026-07-03 12:23:29,726 - INFO - Data ingestion successful! Target table updated: 'cleaned_patient_records'
+2026-07-03 12:24:59,586 - INFO - --- Extract Phase Initiated ---
+2026-07-03 12:24:59,590 - INFO - Extraction Successful. Retrieved 8 patient rows.
+2026-07-03 12:24:59,590 - INFO - --- Transform Phase & Quality Gate Initiated ---
+2026-07-03 12:24:59,592 - INFO - Parsing Blood_Pressure into discrete numerical metrics...
+2026-07-03 12:24:59,596 - INFO - Transformation Complete. Cleaned records remaining: 8 (Dropped: 0)
+2026-07-03 12:24:59,596 - INFO - --- Load Phase Initiated ---
+2026-07-03 12:24:59,640 - INFO - Opening database pipeline stream to Docker...
+2026-07-03 12:24:59,752 - INFO - Data ingestion successful! Target table updated: 'cleaned_patient_records'
+2026-07-03 12:24:59,752 - INFO - DATA PIPELINE RUN COMPLETED ACCORDING TO GOVERNANCE POLICIES 
+
+2026-07-03 12:26:45,114 - INFO - --- Extract Phase Initiated ---
+2026-07-03 12:26:45,140 - INFO - Extraction Successful. Retrieved 8 patient rows.
+2026-07-03 12:26:45,140 - INFO - --- Transform Phase & Quality Gate Initiated ---
+2026-07-03 12:26:45,145 - INFO - Parsing Blood_Pressure into discrete numerical metrics...
+2026-07-03 12:26:45,151 - INFO - Transformation Complete. Cleaned records remaining: 8 (Dropped: 0)
+2026-07-03 12:26:45,151 - INFO - --- Load Phase Initiated ---
+2026-07-03 12:26:45,189 - CRITICAL - Pipeline crashed during execution block: No module named 'psycopg2'
+
